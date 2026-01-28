@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="title_app">BMI CALCULATOR</string>
+    <string name="male">MALE</string>
+    <string name="female">FEMALE</string>
+    <string name="height">HEIGHT</string>
+    <string name="weight">WEIGHT</string>
+    <string name="age">AGE</string>
+    <string name="calculate">CALCULATE BMI</string>
+    <string name="recalculate">RE-CALCULATE</string>
+    <string name="share_result">SHARE RESULT</string>
+    <string name="health_tip_title">Health Tip</string>
+    <string name="cm">cm</string>
+    <string name="ft">ft</string>
+    <string name="in">in</string>
+    <string name="kg">kg</string>
+    <string name="lbs">lbs</string>
+    <string name="your_result">Your Result</string>
+    <string name="normal_bmi_range">Normal BMI range:</string>
+    <string name="normal_bmi_values">18.5 - 25 kg/m2</string>
+    <string name="error_input">Please enter valid inputs</string>
+</resources>

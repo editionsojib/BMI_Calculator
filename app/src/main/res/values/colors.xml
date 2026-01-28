@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- App Theme Colors (Light Mode Defaults) -->
+    <!-- Using a lighter gradient for Light Mode or keeping it dark if "App" style is always dark-ish? 
+         The user said "Ensure the app fully supports Dark Mode (DayNight theme). Define colors properly so that text remains readable in both Light and Dark modes".
+         The current design seems to use a dark gradient background by default. I should probably make the light mode ... light.
+    -->
+    <color name="bg_gradient_start">#FFFFFF</color>
+    <color name="bg_gradient_center">#F0F4F8</color>
+    <color name="bg_gradient_end">#E1E8ED</color>
+    
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_background_selected">#E0E0E0</color>
+    <color name="text_hint">#757575</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="button_color">#EB1555</color>
+    <color name="button_color_pressed">#C51145</color>
+    <color name="fab_bg">#03DAC5</color>
+
+    <!-- BMI Categories -->
+    <color name="bmi_underweight">#FFC107</color> <!-- Yellow -->
+    <color name="bmi_normal">#4CAF50</color>      <!-- Green -->
+    <color name="bmi_overweight">#FF9800</color>   <!-- Orange -->
+    <color name="bmi_obese">#F44336</color>       <!-- Red -->
+</resources>
